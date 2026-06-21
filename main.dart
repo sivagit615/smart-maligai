@@ -2,17 +2,17 @@ import 'package:flutter/material.dart';
 import 'screens/dashboard_screen.dart';
 
 void main() {
-  runApp(const GroceryAI());
+  runApp(const SmartMaligaiApp());
 }
 
-class GroceryAI extends StatelessWidget {
-  const GroceryAI({super.key});
+class SmartMaligaiApp extends StatelessWidget {
+  const SmartMaligaiApp({super.key});
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      title: 'Grocery AI',
+      title: 'Smart Maligai',
       theme: ThemeData(
         primarySwatch: Colors.green,
       ),
@@ -37,7 +37,7 @@ class LoginScreen extends StatelessWidget {
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 const Icon(
-                  Icons.shopping_cart,
+                  Icons.store,
                   size: 100,
                   color: Colors.green,
                 ),
@@ -45,10 +45,19 @@ class LoginScreen extends StatelessWidget {
                 const SizedBox(height: 20),
 
                 const Text(
-                  "Grocery AI",
+                  "Smart Maligai",
                   style: TextStyle(
                     fontSize: 32,
                     fontWeight: FontWeight.bold,
+                  ),
+                ),
+
+                const SizedBox(height: 10),
+
+                const Text(
+                  "Smart Inventory Management",
+                  style: TextStyle(
+                    color: Colors.grey,
                   ),
                 ),
 
@@ -78,14 +87,14 @@ class LoginScreen extends StatelessWidget {
                   height: 50,
                   child: ElevatedButton(
                     onPressed: () {
-    Navigator.push(
-      context,
-      MaterialPageRoute(
-        builder: (context) => const DashboardScreen(),
-      ),
-    );
-  },
-  child: const Text("Login"),
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (context) => const DashboardScreen(),
+                        ),
+                      );
+                    },
+                    child: const Text("Login"),
                   ),
                 ),
               ],
